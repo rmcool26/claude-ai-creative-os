@@ -1,0 +1,14 @@
+# Project brief (copy into each project; keep company briefs private)
+- Company or personal; may files be used with this AI tool?
+- Type (website, web app, mobile, branding, graphics, research):
+- Mode (new / revamp) and current URL or screenshots:
+- Business and what it does:
+- Users and their main problem:
+- The one action that matters most:
+- Success measure:
+- Scope IN:
+- Scope OUT:
+- Brand assets, content, photos, 3D, video available:
+- Budget and deadline:
+- References I like, and why:
+- My own idea or hunch (optional):
